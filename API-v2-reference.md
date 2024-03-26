@@ -358,3 +358,30 @@ status		- round status
 created		- unix timestamp the round was created
 ```
 
+## Balance List
+```
+https://api.gtpool.io/v2/balance/list?key=[YOUR_API_KEY]
+```
+This request will return coins balances available for payouts
+
+
+Response:
+```
+{
+	"result": true
+	"payload": [
+	[...]
+		{
+		"coin": "PWR",
+		"balance": 1052852271
+		}
+	[...]
+	]
+}
+```
+
+Description:
+```
+coin		- coin ticker
+balance		- coin balance
+```
