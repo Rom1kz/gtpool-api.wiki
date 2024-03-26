@@ -232,14 +232,14 @@ Response:
 Description:
 ```
 uniq			- unique worker ID you must use in worker-specific requests
-status			- worker status, `true` when last share received in last 20 min period, `false` otherwise
+status			- worker status, `true` when last share received in the last 20 min period, `false` otherwise
 name			- unique name of the worker
-description		- description you can fill throught the pool form
+description		- description you can fill through the pool form
 created			- time the worker created
 update			- time the worker updated
 coin			- the coin the worker is mining
 coinPicture		- coin logo
-mining			- mining config
+mining			- mining configuration
 miningUnique		- mining unique identificator you must use in mining-specific requests
 hashrate		- worker current hashrate
 hashrateAvg		- worker averaga hashrate for the last 24h period
@@ -250,4 +250,36 @@ shares.valid1h		- valid shares for the last 1h period
 shares.stale1h		- stale shares for the last 1h period
 shares.invalid1h	- stale shares for the last 1h period
 shares.lastValid	- last valid share unix timestamp
+```
+
+## Mining List
+```
+https://api.gtpool.io/v2/mining/list?key=[YOUR_API_KEY]
+```
+
+This request will return all the mining configs available on the pool
+
+Response:
+```
+{
+	"result": true,
+	"payload": [
+	[...]
+		{
+		"uniq": "M8aMJ3QwZqUnofqvzKVGhb5",
+		"name": "ETC / 10 G / PPLNS",
+		"coinPicture": "https://static.gtpool.io/img/coin/etc.png",
+		"coin": "ETC"
+		}
+	[...]
+	]
+}
+```
+
+Description:
+```
+uniq		- unique mining ID you must use in mining -specific requests
+name		- mining configuration
+coin		- the coin the worker is mining
+coinPicture	- coin logo
 ```
