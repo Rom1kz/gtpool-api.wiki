@@ -278,7 +278,7 @@ Response:
 
 Description:
 ```
-uniq		- unique mining ID you must use in mining -specific requests
+uniq		- unique mining ID you must use in mining-specific requests
 name		- mining configuration
 coin		- the coin the worker is mining
 coinPicture	- coin logo
@@ -298,6 +298,12 @@ Request:
 	"uniq": "MD85QXooHsvBXtb4w5GYR1n", 
 	"workers": ["WXmqmWmh5P4Y1R7UdTLUmTv"]
 }
+```
+
+Description:
+```
+uniq		- unique mining ID
+workers		- array of workers uniq the mining will change for
 ```
 
 Response:
