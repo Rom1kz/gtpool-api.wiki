@@ -283,3 +283,30 @@ name		- mining configuration
 coin		- the coin the worker is mining
 coinPicture	- coin logo
 ```
+
+## Mining Change
+```
+https://api.gtpool.io/v2/mining/change?key=[YOUR_API_KEY]
+```
+
+This request will change the workers mining config.
+This request requires JSON-formed POST body with mining and workers info.
+
+Request:
+```
+{
+	"uniq": "MD85QXooHsvBXtb4w5GYR1n", 
+	"workers": ["WXmqmWmh5P4Y1R7UdTLUmTv"]
+}
+```
+
+Response:
+```
+{
+	"result": true
+}
+```
+
+
+
+
