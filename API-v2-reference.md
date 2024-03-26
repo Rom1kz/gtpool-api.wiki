@@ -227,3 +227,27 @@ Response:
 	]
 }
 ```
+
+
+Description:
+```
+uniq			- unique worker ID you must use in worker-specific requests
+status			- worker status, `true` when last share received in last 20 min period, `false` otherwise
+name			- unique name of the worker
+description		- description you can fill throught the pool form
+created			- time the worker created
+update			- time the worker updated
+coin			- the coin the worker is mining
+coinPicture		- coin logo
+mining			- mining config
+miningUnique		- mining unique identificator you must use in mining-specific requests
+hashrate		- worker current hashrate
+hashrateAvg		- worker averaga hashrate for the last 24h period
+lastLogin		- last login unix timestamp
+logins24h		- workers logins for the last 24h period
+
+shares.valid1h		- valid shares for the last 1h period
+shares.stale1h		- stale shares for the last 1h period
+shares.invalid1h	- stale shares for the last 1h period
+shares.lastValid	- last valid share unix timestamp
+```
