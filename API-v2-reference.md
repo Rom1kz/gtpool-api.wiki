@@ -86,3 +86,82 @@ https://api.gtpool.io/v2/account/chart?key=[YOUR_API_KEY]
 ```
 
 To represent last 24h of mining as chart or smth else you can request this method
+
+Response will contain 144 data objects with 10 min frame each
+
+Response:
+```
+{
+	"result": true,
+	"payload": [
+	[...]
+		"1711383000": {
+		"b": "0",
+		"hr": "4724470588",
+		"i": "0",
+		"s": "0",
+		"v": "278",
+		"wc": "1"
+		}
+	[...]
+	]
+}
+```
+
+Description:
+```
+`key`		- unix timestamp frame
+b		- blocks
+hr		- hashrate
+v		- valid shares
+s		- stale shares
+i		- invalid shares
+wc		- workers count with atleast one valid share
+```
+
+## Coin List
+```
+https://api.gtpool.io/v2/coin/list?key=[YOUR_API_KEY]
+```
+This request will return all the coin available on the pool
+
+Response:
+```
+{
+	"result": true,
+	"payload": [
+	[...]
+	{
+            "chain": {
+                "blockReward": 256000000,
+                "blockTime": 14.85,
+                "difficulty": 2174059803460857,
+                "hashrate": 146401329805601,
+                "height": 19576847
+            },
+            "id": 3,
+            "name": "Ethereum Classic",
+            "picture": "https://static.gtpool.io/img/coin/etc.png",
+            "pool": {
+                "lastBlockFound": 19576616,
+                "lastBlockStamp": 1711469436,
+                "workersCount": 1274,
+                "workersHashrate": 1556267904104
+            },
+            "priceBtc": 45826,
+            "priceUsd": 31.9200000762939,
+            "profit": {
+                "forecast": 9461613,
+                "forecastBtc": 4336,
+                "forecastUsd": 3.02,
+                "hashrate": 1000000000,
+                "interval": 86400
+            },
+            "site": "https://ethereumclassic.org/",
+            "status": true,
+            "ticker": "ETC"
+        }
+	[...]
+}
+```
+
