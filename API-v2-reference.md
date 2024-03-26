@@ -188,3 +188,42 @@ profit.interval		- time frame in seconds used to calculate forecast
 profit.forecast		- calculated reward
 ```
 
+## Worker List
+```
+https://api.gtpool.io/v2/worker/list?key=[YOUR_API_KEY]
+```
+
+This request will return all the account workers, created on the pool
+
+Response:
+```
+{
+	"result": true,
+	"payload": [
+	[...]
+		{
+		"uniq": "WXmqmWmh5P4Y1R7UdTLUmTv",
+		"status": true,
+		"name": "forest",
+		"description": "forest",
+		"created": 1701973851,
+		"updated": 1711474221,
+		"coin": "OCTA",
+		"coinPicture": "https://static.gtpool.io/img/coin/octa.png",
+		"mining": "OCTA / 10 G / PPLNS",
+		"miningUniq": "MD85QXooHsvBXtb4w5GYR1n",
+		"shares": {
+			"invalid1h": 0,
+			"lastValid": 1711474298,
+			"stale1h": 11,
+			"valid1h": 1468
+		},
+		"hashrate": 4210941176,
+		"hashrateAvg": 4086362744,
+		"lastLogin": 1711417685,
+		"logins24h": 9
+		}
+	[...]
+	]
+}
+```
