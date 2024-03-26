@@ -390,9 +390,9 @@ balance		- coin balance
 ```
 https://api.gtpool.io/v2/balance/entry/list?key=[YOUR_API_KEY]
 ```
-This request will return last coins balance entries.
+This request will return last coins balance entries
 
-Every matured round or payout change the balance, so you can get the list of balance changes
+Every matured round or payout changes the balance, so you can get the list of balance changes
 
 Response:
 ```
