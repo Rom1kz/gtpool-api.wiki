@@ -11,9 +11,9 @@ Response JSON format
 ```
 {
   "result": true,
-  "payload": {
+  "payload": [
      [JSON_OBJECT]
-  }
+  ]
 }
 ```
 HTTP 200 OK will returns on success requests
@@ -132,6 +132,14 @@ Response:
 	"payload": [
 	[...]
 	{
+            "id": 3,
+            "ticker": "ETC",
+            "name": "Ethereum Classic",
+            "status": true,
+            "picture": "https://static.gtpool.io/img/coin/etc.png",
+            "priceBtc": 45826,
+            "priceUsd": 31.9200000762939,
+            "site": "https://ethereumclassic.org/",
             "chain": {
                 "blockReward": 256000000,
                 "blockTime": 14.85,
@@ -139,29 +147,21 @@ Response:
                 "hashrate": 146401329805601,
                 "height": 19576847
             },
-            "id": 3,
-            "name": "Ethereum Classic",
-            "picture": "https://static.gtpool.io/img/coin/etc.png",
             "pool": {
                 "lastBlockFound": 19576616,
-                "lastBlockStamp": 1711469436,
+                "lastBlockTime": 1711469436,
                 "workersCount": 1274,
                 "workersHashrate": 1556267904104
             },
-            "priceBtc": 45826,
-            "priceUsd": 31.9200000762939,
             "profit": {
                 "forecast": 9461613,
                 "forecastBtc": 4336,
                 "forecastUsd": 3.02,
                 "hashrate": 1000000000,
                 "interval": 86400
-            },
-            "site": "https://ethereumclassic.org/",
-            "status": true,
-            "ticker": "ETC"
+            }
         }
 	[...]
-}
+]}
 ```
 
