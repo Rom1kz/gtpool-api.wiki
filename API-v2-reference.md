@@ -36,7 +36,7 @@ To understand what's wrong you have to check HTTP result code
 
 **Note:** Make sure you are using valid UserAgent header in the requests. Otherwise you may get error 403 from CloudFlare.
 
-**Note:** All the balances and rewards fields represented in satoshi format as long value, to convert it to human-readable format you must divide long value to 100000000
+**Note:** All the balances and rewards fields represented as satoshi format as long value, to convert it to human-readable format you have to divide long value to 100000000
 
 **Note:** All the time fields represented as unix timestamp integer value, use converters to get human-readable format
 
