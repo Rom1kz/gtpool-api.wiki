@@ -1,4 +1,4 @@
-# Basic info
+# Intro
 
 Firstly you need get API KEY from your gtpool.io account profile.
 
@@ -313,6 +313,33 @@ Response:
 }
 ```
 
+## Round List
+```
+https://api.gtpool.io/v2/round/list?key=[YOUR_API_KEY]
+```
+This request will return last rounds entries
 
-
+Response:
+```
+{
+	"result": true
+	"payload": [
+	[...]
+		{
+		"coin": "OCTA",
+		"number": 2403261850,
+		"mining": "OCTA / 10 G / PPLNS",
+		"total": 3450007706,
+		"shares": 1486,
+		"weight": 0.00261538678156064,
+		"reward": 8932874,
+		"fee": 90231,
+		"source": "Mining",
+		"status": "Distributed",
+		"created": 1711469522
+		}
+	[...]
+	]
+}
+```
 
