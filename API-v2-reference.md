@@ -154,8 +154,6 @@ Response:
             },
             "profit": {
                 "forecast": 9461613,
-                "forecastBtc": 4336,
-                "forecastUsd": 3.02,
                 "hashrate": 1000000000,
                 "interval": 86400
             }
@@ -188,7 +186,5 @@ pool.workersHashrate	- pool hashrate
 profit.hashrate		- hashrate used to calculate forecast
 profit.interval		- time frame in seconds used to calculate forecast
 profit.forecast		- calculated reward
-profit.forecastUsd	- calculated reward in USD
-profit.forecastBtc	- calculated reward in bitcoin satoshi
 ```
 
