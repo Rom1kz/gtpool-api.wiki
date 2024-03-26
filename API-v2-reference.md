@@ -132,14 +132,13 @@ Response:
 	"payload": [
 	[...]
 	{
-            "id": 3,
             "ticker": "ETC",
             "name": "Ethereum Classic",
             "status": true,
             "picture": "https://static.gtpool.io/img/coin/etc.png",
+            "site": "https://ethereumclassic.org/",
             "priceBtc": 45826,
             "priceUsd": 31.9200000762939,
-            "site": "https://ethereumclassic.org/",
             "chain": {
                 "blockReward": 256000000,
                 "blockTime": 14.85,
@@ -163,5 +162,33 @@ Response:
         }
 	[...]
 ]}
+```
+
+Description:
+```
+ticker			- coin unique ticker
+name			- name of the project
+status			- status of the chain, it may go down on network failures
+picture			- project logo
+site			- project official site
+priceBtc		- bitcoin satoshi value
+priceUsd		- USD price as double
+
+chain.blockReward	- base reward miner will get for each block found
+chain.blockTime		- chain block time for the last 100 blocks
+chain.difficulty	- current network difficulty
+chain.hashrate		- current network hashrate
+chain.height		- the last block found in the chain
+
+pool.lastBlockFound	- last block found by the pool
+pool.lastBlockTime	- unix timestamp when last block has been found
+pool.workersCount	- pool workers
+pool.workersHashrate	- pool hashrate
+
+profit.hashrate		- hashrate used to calculate forecast
+profit.interval		- time frame in seconds used to calculate forecast
+profit.forecast		- calculated reward
+profit.forecastUsd	- calculated reward in USD
+profit.forecastBtc	- calculated reward in bitcoin satoshi
 ```
 
