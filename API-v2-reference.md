@@ -385,3 +385,39 @@ Description:
 coin		- coin ticker
 balance		- coin balance
 ```
+
+## Balance Entry List
+```
+https://api.gtpool.io/v2/balance/entry/list?key=[YOUR_API_KEY]
+```
+This request will return last coins balance entries
+Every matured round or payout change the balance, so you can get the list of balance changes
+
+Response:
+```
+{
+	"result": true
+	"payload": [
+	[...]
+		{
+		"coin": "PWR",
+		"before": 986553502,
+		"amount": 66298769,
+		"after": 1052852271,
+		"description": "Confirmed Round 2403260350",
+		"created": 1711416723
+		}
+	[...]
+	]
+}
+```
+
+Description:
+```
+coin		- coin ticker
+before		- balance value before change
+amount		- sum of change
+after		- balance value after change
+description	- the reason of balance change
+created		- unix timestamp the record created
+```
