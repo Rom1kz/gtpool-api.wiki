@@ -351,7 +351,7 @@ mining		- mining configuration
 total		- total round reward
 shares		- your shares in the round
 weight		- your weight based on your shares
-reward		- your weight reward
+reward		- your reward base on the weight
 fee		- pool fee
 source		- source of reward
 status		- round status
