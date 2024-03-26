@@ -343,3 +343,18 @@ Response:
 }
 ```
 
+Description:
+```
+coin		- coin ticker
+number		- coin round unique number
+mining		- mining configuration
+total		- total round reward
+shares		- your shares in the round
+weight		- your weight based on your shares
+reward		- your weight reward
+fee		- pool fee
+source		- source of reward
+status		- round status
+created		- unix timestamp the round was created
+```
+
