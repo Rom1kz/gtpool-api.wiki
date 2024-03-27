@@ -44,7 +44,7 @@ To understand what's wrong you have to check HTTP result code
 
 ## Account Summary
 ```
-https://api.gtpool.io/v2/account/summary?key=[YOUR_API_KEY]
+POST https://api.gtpool.io/v2/account/summary?key=[YOUR_API_KEY]
 ```
 
 Response:
