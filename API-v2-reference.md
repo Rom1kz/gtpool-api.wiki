@@ -290,7 +290,8 @@ https://api.gtpool.io/v2/mining/change?key=[YOUR_API_KEY]
 ```
 
 This request will change the workers mining config.
-This request requires JSON-formed POST body with mining and workers info.
+
+JSON-formed POST body with mining and workers info required.
 
 Request:
 ```
