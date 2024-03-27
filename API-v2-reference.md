@@ -60,12 +60,12 @@ Response:
 		"coinPriceUsd": 0.0032011,
 		"balance": 1052852271,
 		"immature": 0,
-		"luck": 84.7,
 		"reward": 1052852271,
 		"reward24h": 1052852271
 		"workersOnline": 1,
 		"workersOffline": 0,
-		"hashrate": 4176705882
+		"hashrate": 4176705882,
+		"luck": 84.7
 		}
 	[...]
 	]
@@ -80,12 +80,12 @@ coinPriceUsd	- coin price in USD as double value
 coinPriceBtc	- coin price in bitcoin satoshi
 balance		- current balance value
 immature	- value of not matured coins
-luck		- account personal coin luck
 reward		- your coin reward on the pool for all the time
 reward24h	- your coin reward for the last 24h period
 workersOnline	- online workers count
 workersOffline	- offline workers count
 hashrate	- sum of workers hashrate
+luck		- account personal coin luck
 ```
 
 ## Account Chart
