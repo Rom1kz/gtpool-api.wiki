@@ -248,7 +248,7 @@ logins24h		- workers logins for the last 24h period
 
 shares.valid1h		- valid shares for the last 1h period
 shares.stale1h		- stale shares for the last 1h period
-shares.invalid1h	- stale shares for the last 1h period
+shares.invalid1h	- invalid shares for the last 1h period
 shares.lastValid	- last valid share unix timestamp
 ```
 
