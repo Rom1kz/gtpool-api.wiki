@@ -90,7 +90,7 @@ luck		- account personal coin luck
 
 ## Account Chart
 ```
-https://api.gtpool.io/v2/account/chart?key=[YOUR_API_KEY]
+POST https://api.gtpool.io/v2/account/chart?key=[YOUR_API_KEY]
 ```
 
 To represent last 24h of mining as chart or smth else you can request this method
@@ -129,7 +129,7 @@ wc		- workers count with atleast one valid share
 
 ## Coin List
 ```
-https://api.gtpool.io/v2/coin/list?key=[YOUR_API_KEY]
+POST https://api.gtpool.io/v2/coin/list?key=[YOUR_API_KEY]
 ```
 This request will return all the coin available on the pool
 
@@ -198,7 +198,7 @@ profit.forecast		- calculated reward
 
 ## Worker List
 ```
-https://api.gtpool.io/v2/worker/list?key=[YOUR_API_KEY]
+POST https://api.gtpool.io/v2/worker/list?key=[YOUR_API_KEY]
 ```
 
 This request will return all the account workers, created on the pool
@@ -262,7 +262,7 @@ shares.lastValid	- last valid share unix timestamp
 
 ## Mining List
 ```
-https://api.gtpool.io/v2/mining/list?key=[YOUR_API_KEY]
+POST https://api.gtpool.io/v2/mining/list?key=[YOUR_API_KEY]
 ```
 
 This request will return all the mining configs available on the pool
@@ -294,7 +294,7 @@ coinPicture	- coin logo
 
 ## Mining Change
 ```
-https://api.gtpool.io/v2/mining/change?key=[YOUR_API_KEY]
+POST https://api.gtpool.io/v2/mining/change?key=[YOUR_API_KEY]
 ```
 
 This request will change the workers mining config.
@@ -324,7 +324,7 @@ Response:
 
 ## Round List
 ```
-https://api.gtpool.io/v2/round/list?key=[YOUR_API_KEY]
+POST https://api.gtpool.io/v2/round/list?key=[YOUR_API_KEY]
 ```
 This request will return last rounds entries
 
@@ -369,7 +369,7 @@ created		- unix timestamp the round was created
 
 ## Balance List
 ```
-https://api.gtpool.io/v2/balance/list?key=[YOUR_API_KEY]
+POST https://api.gtpool.io/v2/balance/list?key=[YOUR_API_KEY]
 ```
 This request will return coins balances available for payouts
 
@@ -397,7 +397,7 @@ balance		- coin balance
 
 ## Balance Entry List
 ```
-https://api.gtpool.io/v2/balance/entry/list?key=[YOUR_API_KEY]
+POST https://api.gtpool.io/v2/balance/entry/list?key=[YOUR_API_KEY]
 ```
 This request will return last coins balance entries
 
