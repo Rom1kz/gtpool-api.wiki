@@ -119,7 +119,7 @@ Response:
 
 Description:
 ```
-`key`		- unix timestamp frame
+time		- unix timestamp frame
 b		- blocks
 hr		- hashrate
 v		- valid shares
