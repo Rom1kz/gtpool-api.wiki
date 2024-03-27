@@ -304,7 +304,7 @@ Request:
 Description:
 ```
 uniq		- unique mining ID
-workers		- array of workers uniq the mining will change for
+workers		- array of workers uniq the mining will changed for
 ```
 
 Response:
