@@ -54,11 +54,11 @@ Response:
 	"payload": [
 	[...]
 		{
-		"balance": 1052852271,
 		"coin": "PWR",
 		"coinPicture": "https://static.gtpool.io/img/coin/pwr.png",
 		"coinPriceBtc": 4,
 		"coinPriceUsd": 0.0032011,
+		"balance": 1052852271,
 		"immature": 0,
 		"luck": 84.7,
 		"reward": 1052852271,
@@ -76,9 +76,9 @@ Description:
 ```
 coin		- coin ticker
 coinPicture	- coin logo
-balance		- current balance value
 coinPriceUsd	- coin price in USD as double value
 coinPriceBtc	- coin price in bitcoin satoshi
+balance		- current balance value
 immature	- value of not matured coins
 luck		- account personal coin luck
 reward		- your coin reward on the pool for all the time
