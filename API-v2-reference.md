@@ -28,6 +28,7 @@ To understand what's wrong you have to check HTTP result code
 ```
 400 BadRequest		- data you sent is not valid
 401 Unauthorized	- check API key
+403 Forbidden		- API key has no permission for requested method
 404 NotFound		- requested resource not found
 500 InternalError	- smth wrong, contact me when you get it ))
 509 LimitExceeded	- some requests has limits and you reached one
