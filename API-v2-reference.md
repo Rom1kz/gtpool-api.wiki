@@ -284,8 +284,10 @@ Response:
 		{
 		"uniq": "M8aMJ3QwZqUnofqvzKVGhb5",
 		"name": "ETC / 10 G / PPLNS",
-		"coinPicture": "https://static.gtpool.io/img/coin/etc.png",
-		"coin": "ETC"
+		"coin": {
+			"ticker": "ETC" 
+			"picture": "https://static.gtpool.io/img/coin/etc.png",
+			}
 		}
 	[...]
 	]
@@ -295,9 +297,10 @@ Response:
 Description:
 ```
 uniq		- unique mining ID you must use in mining-specific requests
-name		- mining configuration
-coin		- the coin the worker is mining
-coinPicture	- coin logo
+config		- mining configuration
+
+coin.ticker		- the coin the worker is mining
+coin.picture	- coin logo
 ```
 
 ## Mining Change
