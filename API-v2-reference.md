@@ -356,9 +356,15 @@ Response:
 	"payload": [
 	[...]
 		{
-		"coin": "OCTA",
+		"coin": {
+			"ticker": "OCTA",
+			"picture": "https://static.gtpool.io/img/coin/octa.png",
+		},
+		"mining": {
+			"uniq": "MD85QXooHsvBXtb4w5GYR1n",
+			"config": "OCTA / 10 G / PPLNS",
+		},
 		"number": 2403261850,
-		"mining": "OCTA / 10 G / PPLNS",
 		"total": 3450007706,
 		"shares": 1486,
 		"weight": 0.00261538678156064,
@@ -375,9 +381,13 @@ Response:
 
 Description:
 ```
-coin		- coin ticker
+coin.ticker	- the coin the worker is mining
+coin.picture	- coin logo
+
+mining.uniq	- mining unique identificator you must use in mining-specific requests
+mining.config	- mining configuration
+
 number		- coin round unique number
-mining		- mining configuration
 total		- total round reward
 shares		- your shares in the round
 weight		- your weight based on your shares
