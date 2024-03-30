@@ -297,7 +297,7 @@ Response:
 			"picture": "https://static.gtpool.io/img/coin/etc.png"
 		},
 		"uniq": "M8aMJ3QwZqUnofqvzKVGhb5",
-		"name": "ETC / 10 G / PPLNS"
+		"config": "ETC / 10 G / PPLNS"
 		}
 	[...]
 	]
