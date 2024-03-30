@@ -224,10 +224,14 @@ Response:
 		"description": "forest",
 		"created": 1701973851,
 		"updated": 1711474221,
-		"coin": "OCTA",
-		"coinPicture": "https://static.gtpool.io/img/coin/octa.png",
-		"mining": "OCTA / 10 G / PPLNS",
-		"miningUniq": "MD85QXooHsvBXtb4w5GYR1n",
+		"coin": {
+			"ticker": "OCTA",
+			"picture": "https://static.gtpool.io/img/coin/octa.png",
+		},
+		"mining": {
+			"uniq": "MD85QXooHsvBXtb4w5GYR1n",
+			"config": "OCTA / 10 G / PPLNS",
+		},
 		"shares": {
 			"invalid1h": 0,
 			"lastValid": 1711474298,
@@ -253,19 +257,22 @@ name			- unique name of the worker
 description		- description you can fill through the pool form
 created			- time the worker created
 update			- time the worker updated
-coin			- the coin the worker is mining
-coinPicture		- coin logo
-mining			- mining configuration
-miningUnique		- mining unique identificator you must use in mining-specific requests
-hashrate		- worker current hashrate
-hashrateAvg		- worker averaga hashrate for the last 24h period
-lastLogin		- last login unix timestamp
-logins24h		- workers logins for the last 24h period
+
+coin.ticker		- the coin the worker is mining
+coin.picture		- coin logo
+
+mining.uniq		- mining unique identificator you must use in mining-specific requests
+mining.config		- mining configuration
 
 shares.valid1h		- valid shares for the last 1h period
 shares.stale1h		- stale shares for the last 1h period
 shares.invalid1h	- invalid shares for the last 1h period
 shares.lastValid	- last valid share unix timestamp
+
+hashrate		- worker current hashrate
+hashrateAvg		- worker averaga hashrate for the last 24h period
+lastLogin		- last login unix timestamp
+logins24h		- workers logins for the last 24h period
 ```
 
 ## Mining List
