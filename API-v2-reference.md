@@ -61,10 +61,12 @@ Response:
 	"payload": [
 	[...]
 		{
-		"coin": "PWR",
-		"coinPicture": "https://static.gtpool.io/img/coin/pwr.png",
-		"coinPriceBtc": 4,
-		"coinPriceUsd": 0.0032011,
+		"coin": {
+			"ticker": "PWR",
+			"picture": "https://static.gtpool.io/img/coin/pwr.png",
+			"priceBtc": 4,
+			"priceUsd": 0.0032011,
+		},
 		"balance": 1052852271,
 		"immature": 0,
 		"reward": 1052852271,
@@ -81,10 +83,11 @@ Response:
 
 Description:
 ```
-coin		- coin ticker
-coinPicture	- coin logo
-coinPriceUsd	- coin price in USD as double value
-coinPriceBtc	- coin price in bitcoin satoshi
+coin.ticker	- coin ticker
+coin.picture	- coin logo
+coin.priceUsd	- coin price in USD as double value
+coin.priceBtc	- coin price in bitcoin satoshi
+
 balance		- current balance value
 immature	- value of not matured coins
 reward		- your coin reward on the pool for all the time
