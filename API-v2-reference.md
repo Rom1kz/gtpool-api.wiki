@@ -394,7 +394,7 @@ weight		- your weight based on your shares
 reward		- your reward base on the weight
 fee		- pool fee
 source		- source of reward
-status		- round status [Created, Distributed, Commited, Rejected]
+status		- round status [Created, Distributed, Committed, Rejected]
 created		- unix timestamp the round was created
 ```
 
