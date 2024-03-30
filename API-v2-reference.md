@@ -65,7 +65,7 @@ Response:
 			"ticker": "PWR",
 			"picture": "https://static.gtpool.io/img/coin/pwr.png",
 			"priceBtc": 4,
-			"priceUsd": 0.0032011,
+			"priceUsd": 0.0032011
 		},
 		"balance": 1052852271,
 		"immature": 0,
@@ -229,11 +229,11 @@ Response:
 		"updated": 1711474221,
 		"coin": {
 			"ticker": "OCTA",
-			"picture": "https://static.gtpool.io/img/coin/octa.png",
+			"picture": "https://static.gtpool.io/img/coin/octa.png"
 		},
 		"mining": {
 			"uniq": "MD85QXooHsvBXtb4w5GYR1n",
-			"config": "OCTA / 10 G / PPLNS",
+			"config": "OCTA / 10 G / PPLNS"
 		},
 		"shares": {
 			"invalid1h": 0,
@@ -292,12 +292,12 @@ Response:
 	"payload": [
 	[...]
 		{
-		"uniq": "M8aMJ3QwZqUnofqvzKVGhb5",
-		"name": "ETC / 10 G / PPLNS",
 		"coin": {
 			"ticker": "ETC" 
-			"picture": "https://static.gtpool.io/img/coin/etc.png",
-			}
+			"picture": "https://static.gtpool.io/img/coin/etc.png"
+		},
+		"uniq": "M8aMJ3QwZqUnofqvzKVGhb5",
+		"name": "ETC / 10 G / PPLNS"
 		}
 	[...]
 	]
@@ -306,11 +306,11 @@ Response:
 
 Description:
 ```
+coin.ticker	- the coin the worker is mining
+coin.picture	- coin logo
+
 uniq		- unique mining ID you must use in mining-specific requests
 config		- mining configuration
-
-coin.ticker		- the coin the worker is mining
-coin.picture	- coin logo
 ```
 
 ## Mining Change
@@ -358,11 +358,11 @@ Response:
 		{
 		"coin": {
 			"ticker": "OCTA",
-			"picture": "https://static.gtpool.io/img/coin/octa.png",
+			"picture": "https://static.gtpool.io/img/coin/octa.png"
 		},
 		"mining": {
 			"uniq": "MD85QXooHsvBXtb4w5GYR1n",
-			"config": "OCTA / 10 G / PPLNS",
+			"config": "OCTA / 10 G / PPLNS"
 		},
 		"number": 2403261850,
 		"total": 3450007706,
@@ -412,7 +412,12 @@ Response:
 	"payload": [
 	[...]
 		{
-		"coin": "PWR",
+		"coin": {
+			"ticker": "PWR",
+			"picture": "https://static.gtpool.io/img/coin/pwr.png",
+			"priceBtc": 4,
+			"priceUsd": 0.0032011
+		},
 		"balance": 1052852271
 		}
 	[...]
@@ -422,7 +427,11 @@ Response:
 
 Description:
 ```
-coin		- coin ticker
+coin.ticker	- coin ticker
+coin.picture	- coin logo
+coin.priceUsd	- coin price in USD as double value
+coin.priceBtc	- coin price in bitcoin satoshi
+
 balance		- coin balance
 ```
 
@@ -441,7 +450,10 @@ Response:
 	"payload": [
 	[...]
 		{
-		"coin": "PWR",
+		"coin": {
+			"ticker": "PWR",
+			"picture": "https://static.gtpool.io/img/coin/pwr.png"
+		},
 		"before": 986553502,
 		"amount": 66298769,
 		"after": 1052852271,
@@ -455,7 +467,9 @@ Response:
 
 Description:
 ```
-coin		- coin ticker
+coin.ticker	- coin ticker
+coin.picture	- coin logo
+
 before		- balance value before change
 amount		- sum of change
 after		- balance value after change
