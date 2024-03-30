@@ -1,5 +1,7 @@
 # Intro
 
+**API v2 is still under development, feel free to propose any features and options**
+
 Firstly you need get API KEY from your gtpool.io account profile.
 
 Request url format is [https://api.gtpool.io/v2/[REQUEST_URI]?key=[YOUR_API_KEY]](https://api.gtpool.io/v2/%5BREQUEST%5D?key=%5BYOUR_API_KEY%5D). 
