@@ -233,7 +233,7 @@ Description:
 online		- count of online workers
 offline		- count of offline workers
 hashrate	- hashrate sum
-hashrateAvg	- averagehashrate sum
+hashrateAvg	- average hashrate sum
 logins24h	- sum of all workers longins for the past 24h
 ```
 
