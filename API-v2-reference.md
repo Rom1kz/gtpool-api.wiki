@@ -223,7 +223,7 @@ Response:
 		"offline": 82,
 		"hashrate": 36734470497,
 		"hashrateAgv": 38202161861,
-		"logins24h": 77883
+		"logins24h": 73
 	}
 }
 ```
