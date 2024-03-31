@@ -207,6 +207,36 @@ profit.interval		- time frame in seconds used to calculate forecast
 profit.forecast		- calculated reward
 ```
 
+## Worker Summary
+```
+POST https://api.gtpool.io/v2/worker/summary?key=[YOUR_API_KEY]
+```
+
+This request will return summarized workers info
+
+Response:
+```
+{
+	"result": true,
+	"payload": {
+		"online": 181,
+		"offline": 82,
+		"hashrate": 36734470497,
+		"hashrateAgv": 38202161861,
+		"logins24h": 77883
+	}
+}
+```
+
+Description:
+```
+online		- count of online workers
+offline		- count of offline workers
+hashrate	- hashrate sum
+hashrateAvg	- averagehashrate sum
+logins24h	- sum of all workers longins for the past 24h
+```
+
 ## Worker List
 ```
 POST https://api.gtpool.io/v2/worker/list?key=[YOUR_API_KEY]
