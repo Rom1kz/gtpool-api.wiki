@@ -222,7 +222,7 @@ Response:
 		"online": 181,
 		"offline": 82,
 		"hashrate": 36734470497,
-		"hashrateAgv": 38202161861,
+		"hashrateAvg": 38202161861,
 		"logins24h": 73
 	}
 }
