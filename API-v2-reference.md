@@ -610,3 +610,72 @@ automatic	- is automatic payouts enable for this wallet
 threshold	- automatic payout amount threshold
 created		- unix timestamp wallet was created
 ```
+
+
+## Payout Create
+```
+POST https://api.gtpool.io/v2/payout/create?key=[YOUR_API_KEY]
+```
+
+This request will produce a payout
+
+Request:
+```
+{
+	"wallet": "T3YfjKg7c5FARSsMvujGXXX", 
+	"amount": 100000000
+}
+```
+
+Description:
+```
+wallet		- unique wallet ID
+amount		- payout amount in satoshi
+```
+
+Response:
+```
+{
+	"result": true
+	"payload": [
+	[...]
+        {
+            "coin": {
+                "picture": "https://static.gtpool.io/img/coin/octa.png",
+                "ticker": "OCTA"
+            },
+            "wallet": {
+                "uniq": "T3YfjKg7c5FARSsMvujGXXX",
+                "hash": "0x...",
+                "description": "octa"
+            },
+            "amount": 100000000,
+            "status": "Completed",
+            "txHash": "0x...",
+            "txLink": "https://explorer.octa.space/tx/0x...",
+            "type": "Withdrawal",
+            "uniq": "P7oUjDPu3DdDckwUMWdzXXX",
+            "created": 1712097050
+        }
+	[...]
+	]
+}
+```
+
+Description:
+```
+coin.ticker		- coin ticker
+coin.picture		- coin logo
+
+wallet.uniq		- unique ID of the wallet
+wallet.hash		- blockchain wallet hash
+wallet.description	- user filled wallet description
+
+amount			- payout amount in satoshi
+status			- payout status [Created, Pending, Completed, Failed, Denied, Reverted]
+txHash			- blockchain tx hash
+txLink			- explorer link
+type			- payout type [Withdrawal, Automatic]
+uniq			- unique payout ID
+created			- unix timestamp payout was created
+```
