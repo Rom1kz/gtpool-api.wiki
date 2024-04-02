@@ -509,3 +509,56 @@ after		- balance value after change
 description	- the reason of balance change
 created		- unix timestamp the record created
 ```
+
+## Payout List
+```
+POST https://api.gtpool.io/v2/payout/list?key=[YOUR_API_KEY]
+```
+
+This request will return list of the last payouts
+Response:
+```
+{
+	"result": true
+	"payload": [
+	[...]
+        {
+            "coin": {
+                "picture": "https://static.gtpool.io/img/coin/octa.png",
+                "ticker": "OCTA"
+            },
+            "wallet": {
+                "description": "octa",
+                "hash": "0x...",
+                "uniq": "T3YfjKg7c5FARSsMvujGXXX"
+            },
+            "amount": 100000000,
+            "status": "Completed",
+            "txHash": "0x...",
+            "txLink": "https://explorer.octa.space/tx/0x...",
+            "type": "Withdrawal",
+            "uniq": "P7oUjDPu3DdDckwUMWdzXXX",
+            "created": 1712097050
+        }
+	[...]
+	]
+}
+```
+
+Description:
+```
+coin.ticker		- coin ticker
+coin.picture		- coin logo
+
+wallet.description	- user filled wallet description
+wallet.uniq		- unique ID of the wallet
+wallet.hash		- blockchain wallet hash
+
+amount			- payout amount
+status			- payout status [Created, Pending, Completed, Failed, Denied, Reverted]
+txHash			- blockchain tx hash
+txLink			- explorer link
+type			- payout type [Withdrawal, Automatic]
+uniq			- unique payout ID
+created			- unix timestamp payout was created
+```
