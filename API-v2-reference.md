@@ -516,6 +516,7 @@ POST https://api.gtpool.io/v2/payout/list?key=[YOUR_API_KEY]
 ```
 
 This request will return list of the last payouts
+
 Response:
 ```
 {
