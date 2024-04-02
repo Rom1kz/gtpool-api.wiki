@@ -529,9 +529,9 @@ Response:
                 "ticker": "OCTA"
             },
             "wallet": {
-                "description": "octa",
+                "uniq": "T3YfjKg7c5FARSsMvujGXXX",
                 "hash": "0x...",
-                "uniq": "T3YfjKg7c5FARSsMvujGXXX"
+                "description": "octa"
             },
             "amount": 100000000,
             "status": "Completed",
@@ -551,15 +551,62 @@ Description:
 coin.ticker		- coin ticker
 coin.picture		- coin logo
 
-wallet.description	- user filled wallet description
 wallet.uniq		- unique ID of the wallet
 wallet.hash		- blockchain wallet hash
+wallet.description	- user filled wallet description
 
-amount			- payout amount
+amount			- payout amount in satoshi
 status			- payout status [Created, Pending, Completed, Failed, Denied, Reverted]
 txHash			- blockchain tx hash
 txLink			- explorer link
 type			- payout type [Withdrawal, Automatic]
 uniq			- unique payout ID
 created			- unix timestamp payout was created
+```
+
+## Payout Wallet List
+```
+POST https://api.gtpool.io/v2/payout/wallet/list?key=[YOUR_API_KEY]
+```
+
+This request will return list of account wallets
+
+Response:
+```
+{
+	"result": true
+	"payload": [
+	[...]
+        {
+            "coin": {
+                "picture": "https://static.gtpool.io/img/coin/octa.png",
+                "ticker": "OCTA"
+            },
+            "uniq": "T3YfjKg7c5FARSsMvujGXXX",
+            "hash": "0x...",
+            "description": "octa",
+            "amountMin": 100000000,
+            "amountMax": 300000000000,
+            "automatic": false,
+            "threshold": 100000000,
+            "created": 1712095888
+        }
+	[...]
+	]
+}
+```
+
+Description:
+```
+coin.ticker	- coin ticker
+coin.picture	- coin logo
+
+uniq		- unique ID of the wallet
+hash		- blockchain wallet hash
+description	- user filled wallet description
+amountMin	- minimum allowed amount
+amountMax	- maximum allowed amount
+automatic	- is automatic payouts enable for this wallet
+threshold	- automatic payout amount threshold
+created		- unix timestamp wallet was created
 ```
