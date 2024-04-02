@@ -32,12 +32,15 @@ When the request fails you will get
 ```
 To understand what's wrong you have to check HTTP result code
 ```
-400 BadRequest		- data you sent is not valid
-401 Unauthorized	- check API key
-403 Forbidden		- API key has no permission for requested method
-404 NotFound		- requested resource not found
-500 InternalError	- smth wrong, contact me when you get it ))
-509 LimitExceeded	- some requests has limits and you reached one
+400 BadRequest			- data you sent is not valid
+401 Unauthorized		- check API key
+402 PaymentRequired		- in most cases it means insufficient funds
+403 Forbidden			- API key has no permission for requested method
+404 NotFound			- requested resource not found
+422 Unprocessable		- data you sent is out of allowed range
+500 InternalError		- smth wrong, contact me when you get it ))
+509 LimitExceeded		- some requests has limits and you reached one
+540 TemporarilyDisabled		- request you made can't processed at present
 ```
 
 
