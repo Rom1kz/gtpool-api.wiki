@@ -40,7 +40,7 @@ To understand what's wrong you have to check HTTP result code
 422 Unprocessable		- data you sent is out of allowed range
 500 InternalError		- smth wrong, contact me when you get it ))
 509 LimitExceeded		- some requests has limits and you reached one
-540 TemporarilyDisabled		- request you made can't processed at present
+540 TemporarilyDisabled		- request you made can't be processed at present
 ```
 
 
