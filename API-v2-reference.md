@@ -30,6 +30,7 @@ When the request fails you will get
   "result": false
 }
 ```
+
 To understand what's wrong you have to check HTTP result code
 ```
 400 BadRequest			- data you sent is not valid
@@ -678,4 +679,12 @@ txLink			- explorer link
 type			- payout type [Withdrawal, Automatic]
 uniq			- unique payout ID
 created			- unix timestamp payout was created
+```
+
+Payout may fail with one of the error code below
+```
+402 PaymentRequired		- insufficient funds
+403 Forbidden			- API key has no permission for payouts requests
+422 Unprocessable		- data you sent is out of allowed range (out of min and max amount)
+540 TemporarilyDisabled		- payouts for the coin you requested is temporarily disabled
 ```
