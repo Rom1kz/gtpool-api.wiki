@@ -651,7 +651,7 @@ Response:
                 "description": "octa"
             },
             "amount": 100000000,
-            "status": "Completed",
+            "status": "Created",
             "txHash": "0x...",
             "txLink": "https://explorer.octa.space/tx/0x...",
             "type": "Withdrawal",
