@@ -1,6 +1,6 @@
 # Intro
 
-**API v2 is still under development, feel free to propose any features and options**
+**API v2 is still under development, feel free to propose any features and ideas**
 
 
 
