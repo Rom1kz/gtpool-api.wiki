@@ -231,7 +231,7 @@ Response:
         	"shares": {
             		"valid1h": 13371,
             		"stale1h": 40,
-            		"invalid1h": 1,
+            		"invalid1h": 1
         	}
 	}
 }
