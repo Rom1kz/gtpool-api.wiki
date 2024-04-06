@@ -227,18 +227,27 @@ Response:
 		"offline": 82,
 		"hashrate": 36734470497,
 		"hashrateAvg": 38202161861,
-		"logins24h": 73
+		"logins24h": 73,
+        	"shares": {
+            		"valid1h": 13371,
+            		"stale1h": 40,
+            		"invalid1h": 1,
+        	}
 	}
 }
 ```
 
 Description:
 ```
-online		- count of online workers
-offline		- count of offline workers
-hashrate	- hashrate sum
-hashrateAvg	- average hashrate sum
-logins24h	- sum of all workers longins for the past 24h
+online			- count of online workers
+offline			- count of offline workers
+hashrate		- hashrate sum
+hashrateAvg		- average hashrate sum
+logins24h		- sum of all workers longins for the past 24h
+
+shares.valid1h		- sum of valid shares for the last 1h period
+shares.stale1h		- sum of stale shares for the last 1h period
+shares.invalid1h	- sum of invalid shares for the last 1h period
 ```
 
 ## Worker List
