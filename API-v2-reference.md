@@ -647,9 +647,7 @@ Response:
 ```
 {
 	"result": true
-	"payload": [
-	[...]
-        {
+	"payload": {
             "coin": {
                 "picture": "https://static.gtpool.io/img/coin/octa.png",
                 "ticker": "OCTA"
@@ -667,8 +665,6 @@ Response:
             "uniq": "P7oUjDPu3DdDckwUMWdzXXX",
             "created": 1712097050
         }
-	[...]
-	]
 }
 ```
 
