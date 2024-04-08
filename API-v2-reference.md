@@ -395,7 +395,7 @@ This request will return last rounds entries
 Response:
 ```
 {
-	"result": true
+	"result": true,
 	"payload": [
 	[...]
 		{
@@ -451,7 +451,7 @@ This request will return coins balances available for payouts
 Response:
 ```
 {
-	"result": true
+	"result": true,
 	"payload": [
 	[...]
 		{
@@ -489,7 +489,7 @@ Every matured round or payout changes the balance, so you can get the list of ba
 Response:
 ```
 {
-	"result": true
+	"result": true,
 	"payload": [
 	[...]
 		{
@@ -530,7 +530,7 @@ This request will return list of the last payouts
 Response:
 ```
 {
-	"result": true
+	"result": true,
 	"payload": [
 	[...]
         {
@@ -584,7 +584,7 @@ This request will return list of account wallets
 Response:
 ```
 {
-	"result": true
+	"result": true,
 	"payload": [
 	[...]
         {
@@ -646,7 +646,7 @@ amount		- payout amount in satoshi
 Response:
 ```
 {
-	"result": true
+	"result": true,
 	"payload": {
             "coin": {
                 "picture": "https://static.gtpool.io/img/coin/octa.png",
