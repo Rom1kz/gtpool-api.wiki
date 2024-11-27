@@ -101,6 +101,64 @@ workersOffline	- offline workers count
 hashrate	- sum of workers hashrate
 luck		- account personal coin luck
 ```
+## Account Overall Report
+```
+POST https://api.gtpool.io/v2/account/overall?key=[YOUR_API_KEY]
+```
+This request returns 30 days summarized mining overall report
+
+Response:
+```
+{
+	"result": true,
+	"payload": [
+	[...]
+	{
+		"date": 1732492800,
+		"hashrate": 4322087009,
+		"workers": 1
+		"minings": [
+		[...]
+		{
+			"mining": "ZIL / 10 G / PPLNS",
+			"coin": "ZIL",
+			"difficulty": 621458829074771,
+			"reward": 2034800482,
+			"priceBtc": 529,
+			"priceBtcOndate": 509,
+			"priceUsd": 0.5017,
+			"priceUsdOndate": 0.4967,
+			"sharesInvalid": 0,
+			"sharesStale": 1,
+			"sharesValid": 948,
+			"workers": 1
+		}
+		[...]
+	}
+	[...]
+	]
+}
+```
+Description:
+```
+date			- unix timestamp frame corresponding to a single day
+hashrate		- average daily hashrate
+workers			- workers count that sent at least 1 valid share this day
+minings			- detailed mining sections
+minings.mining		- pool mining configuration
+minings.coin		- a coin configured in this mining
+minings.difficulty	- average mining network difficulty
+minings.reward		- reward obtained on this day
+minings.priceUsd	- reward represented as USD (actual costs)
+minings.priceBtc	- reward represented as BTC in sat (actual costs)
+minings.priceUsdOndate	- reward represented as USD (on date costs)
+minings.priceBtcOndate	- reward represented as BTC in sat (on date costs)
+minings.sharesValid	- valid shares count
+minings.sharesStale	- stale shares count
+minings.sharesInvalid	- invalid shares count
+minings.workers		- workers count that sent at least 1 valid share
+```
+
 
 ## Account Chart
 ```
