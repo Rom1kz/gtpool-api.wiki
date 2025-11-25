@@ -221,6 +221,7 @@ Response:
             "site": "https://ethereumclassic.org/",
             "priceBtc": 45826,
             "priceUsd": 31.9200000762939,
+            "minPayout": 10000000,
             "chain": {
                 "blockReward": 256000000,
                 "blockTime": 14.85,
@@ -253,6 +254,7 @@ picture			- project logo
 site			- project official site
 priceBtc		- bitcoin satoshi value
 priceUsd		- USD price as double
+minPayout		- minimal payout available
 
 chain.blockReward	- base reward miner will get for each block found
 chain.blockTime		- chain block time for the last 100 blocks
